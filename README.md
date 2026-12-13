@@ -24,3 +24,15 @@ A small, offline-first Chrome extension for learners to set a lesson focus, comp
 **Privacy disclosure:** The extension uses Chrome local storage only for the lesson focus, checklist state and reflection notes entered by the user. It does not collect or transmit data.
 
 **Important:** Chrome Web Store requires a one-time developer registration fee and Google account verification. Publishing needs a registered developer account and a store review.
+
+
+## About Safe Path Driving School
+
+Safe Path Driving School offers manual and automatic driving lessons in Blackburn, Darwen and nearby Lancashire areas.
+
+- [Safe Path Driving School website](https://safepathdrivingschool.co.uk/)
+- [Driving lessons in Blackburn](https://safepathdrivingschool.co.uk/driving-lessons-blackburn/)
+- [Driving lessons in Darwen](https://safepathdrivingschool.co.uk/driving-lessons-darwen/)
+- [Driving lessons in Accrington](https://safepathdrivingschool.co.uk/driving-lessons-accrington/)
+
+This project is a learner reflection aid and does not replace professional driving instruction.
