@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Safe Path Learner Companion</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><div class="brand">SAFE PATH <span>LEARNER COMPANION</span></div><p>Plan your focus. Notice your progress.</p></header>
+<nav aria-label="Sections"><button class="tab active" data-tab="plan">Lesson plan</button><button class="tab" data-tab="reflect">Reflection</button></nav>
+<main>
+<section id="plan" class="panel active">
+  <label for="focus">What would you like to practise?</label>
+  <input id="focus" maxlength="100" placeholder="e.g. meeting traffic safely">
+  <h2>Before you start</h2>
+  <label class="check"><input type="checkbox" data-check="seat"> Seat, mirrors and controls set</label>
+  <label class="check"><input type="checkbox" data-check="goal"> Lesson goal agreed</label>
+  <label class="check"><input type="checkbox" data-check="questions"> Questions or worries shared</label>
+  <button id="savePlan" class="primary">Save lesson plan</button>
+  <p id="planStatus" class="status" aria-live="polite"></p>
+  <div class="links"><a href="https://safepathdrivingschool.co.uk/driving-lessons-blackburn/" target="_blank" rel="noreferrer">Blackburn lessons</a><a href="https://safepathdrivingschool.co.uk/driving-lessons-darwen/" target="_blank" rel="noreferrer">Darwen lessons</a><a href="https://safepathdrivingschool.co.uk/driving-lessons-accrington/" target="_blank" rel="noreferrer">Accrington lessons</a></div>
+</section>
+<section id="reflect" class="panel">
+  <p class="hint">After your lesson, record one thing you did well and one thing to work on next time.</p>
+  <label for="win">One thing I did well</label><textarea id="win" maxlength="300" rows="3" placeholder="Write a short note"></textarea>
+  <label for="next">Next lesson, I will focus on</label><textarea id="next" maxlength="300" rows="3" placeholder="Write a short note"></textarea>
+  <button id="saveReflection" class="primary">Save reflection</button>
+  <p id="reflectionStatus" class="status" aria-live="polite"></p>
+  <div class="privacy">Your plan and reflection are stored locally in this Chrome browser. They are not sent to Safe Path or any server.</div>
+  <button id="clearData" class="secondary">Clear saved notes</button>
+</section>
+</main>
+<footer><a href="https://safepathdrivingschool.co.uk/" target="_blank" rel="noreferrer">Safe Path Driving School</a><span>Manual &amp; automatic lessons</span></footer>
+<script src="popup.js"></script>
+</body></html>
