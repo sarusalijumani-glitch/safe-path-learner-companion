@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Safe Path Learner Companion",
+  "version": "1.0.0",
+  "description": "Plan a driving lesson, track your focus and reflect on progress. Your notes stay on this device.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "Learner Companion",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "128": "icon128.png"
+  }
+}
